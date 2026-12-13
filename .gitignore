@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+db_simple_backup_*/
+db_advanced_backup_*/
+.gradio/
+.gitignore.bak
+MLOps Lab 6.pdf
